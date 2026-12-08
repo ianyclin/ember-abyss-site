@@ -13,4 +13,4 @@ https://ember.sanbaofang.com/
 
 Cloudflare Pages：Production branch `main`、Build command 空白、Build output directory 空白、Custom domain `ember.sanbaofang.com`。
 
-指數三寶飯製作・hello@sanbaofang.com
+三寶飯製作・hello@sanbaofang.com
