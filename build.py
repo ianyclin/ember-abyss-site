@@ -40,7 +40,7 @@ def page(name, body, up):
 <div class="langs"><button type="button" data-set="zh-Hant">繁中</button><button type="button" data-set="en">EN</button><button type="button" data-set="ja">日本語</button></div>
 </div></header>
 {body}
-<footer><div class="wrap">{L("燼燈深淵", "Emberlamp Abyss", "燼燈深淵")}・指數三寶飯製作・<a href="mailto:{MAIL}">{MAIL}</a></div></footer>
+<footer><div class="wrap">{L("燼燈深淵", "Emberlamp Abyss", "燼燈深淵")}・三寶飯製作・<a href="mailto:{MAIL}">{MAIL}</a></div></footer>
 </body>
 </html>
 '''

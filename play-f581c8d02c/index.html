@@ -1757,7 +1757,7 @@ function zoomButton(id){return `<button class="btn small" id="${id}" type="butto
 function bindZoom(id,again){const b=$('#'+id);if(b)b.onclick=()=>{ZOOM=ZOOMS[(ZOOMS.indexOf(ZOOM)+1)%ZOOMS.length];try{localStorage.setItem(ZOOM_KEY,ZOOM)}catch(e){}resize();again()}}
 function bindStyle(id,again){const b=$('#'+id);if(b)b.onclick=()=>{STYLE=STYLE==='pixel'?'glyph':'pixel';try{localStorage.setItem(STYLE_KEY,STYLE)}catch(e){}again()}}
 // 關於：版本、製作、字型授權（OFL 規定散布字型時要附上授權；完整授權文字在 fonts/LICENSES/）
-const VERSION='1.0.0',CREDIT='指數三寶飯';   // CREDIT：上架前填上你要顯示的名字或工作室名稱
+const VERSION='1.0.0',CREDIT='三寶飯';   // CREDIT：上架前填上你要顯示的名字或工作室名稱
 const FONT_CREDITS=[['Noto Serif TC / SC / JP','Google'],['LXGW WenKai TC','LXGW'],['Ma Shan Zheng','Ma Shan Zheng'],['Shippori Mincho B1','FONTDASU'],['Cinzel','Natanael Gama'],['Crimson Pro','Jacques Le Bailly'],['IBM Plex Mono','IBM']];
 // 測試模式：在「關於」連點版本號 5 次切換。所有職業解鎖、每個職業都能選困難（上架前可整段移除）
 const IS_APP_BUILD=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())||/Electron/.test(navigator.userAgent);   // App 版：測試模式完全關閉
